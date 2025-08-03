@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+:root {
+    --cor-primaria: #5a0096;
+    --cor-secundaria: #6f33b3;
+    --cor-terciaria: #d0a8e2;
+}
+
+*{
+    margin: 0;
+    padding: 0;  
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    color: #333;
+}
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    margin: 20px 0;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+section h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+}
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+.card h3 {
+    color: var(--cor-primaria);
+    margin: 10px 0;
+}
+.card p {
+    color: #666;
+}
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.card a:hover {
+    background-color: var(--cor-terciaria);
+}
